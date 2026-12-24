@@ -1,1 +1,1 @@
-{"run":"51589901157","url":"","port":"","health":"","restarts":0,"up":985,"ts":1798118111,"status":"running","err":"","next":"","next_ts":0}
+{"run":"51589901157","url":"","port":"","health":"","restarts":0,"up":1287,"ts":1798118413,"status":"running","err":"[34/6220] ERR aardspark@hotmail.co.uk:Fthinoboro1 | [net_ConnectionError] ","next":"","next_ts":0}
